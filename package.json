@@ -37,7 +37,7 @@
     "imapflow": "^2.12.2",
     "libheif-js": "^1.23.5",
     "mime-types": "^3.0.2",
-    "music-metadata": "^12.8.2",
+    "music-metadata": "^13.0.1",
     "nodemailer": "^10.6.1",
     "openid-client": "^6.9.1",
     "pg": "^8.23.1",
