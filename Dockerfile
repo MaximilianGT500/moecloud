@@ -1,6 +1,6 @@
 ARG NODE_VERSION=26
 
-FROM mwader/static-ffmpeg:9.0.2-1 AS ffmpeg
+FROM mwader/static-ffmpeg:9.1 AS ffmpeg
 
 FROM --platform=$BUILDPLATFORM node:${NODE_VERSION}-slim AS web
 WORKDIR /build
